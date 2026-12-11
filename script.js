@@ -1,4 +1,4 @@
-(() => {
+x`(() => {
   const navToggle = document.querySelector(".nav-toggle");
   const navMenu = document.querySelector("#nav-menu");
   const navLinks = document.querySelectorAll(".nav-link");
