@@ -1,0 +1,30 @@
+TaskFlow Landing Page — Goals & Features
+
+Goals:
+- Build a clean, modern, professional public landing page for TaskFlow, a simple task-tracking web app.
+- Target audience: small teams and freelancers evaluating the product.
+- Fully responsive layout that looks good down to a 375px phone screen.
+- Plain HTML, CSS, and vanilla JavaScript only — no frameworks and no build step, ready for static deployment on GitHub Pages.
+
+Sections & Features:
+1. Sticky Navigation Bar
+   - Links to the three main sections: Home, Features, and Contact.
+   - Responsive navigation for mobile viewports (375px+).
+
+2. Home Hero Section
+   - Product name (TaskFlow).
+   - One-line pitch tailored to small teams and freelancers.
+   - Primary call-to-action (CTA) button.
+
+3. Features Section
+   - Six feature cards, each with an icon, a title, and a short description:
+     1) Quick Task Capture — Add, assign, and prioritize tasks in seconds without clutter.
+     2) Team & Client Boards — Keep small teams and freelance projects organized in shared boards.
+     3) Due Dates & Reminders — Stay on top of deadlines with clear schedules and timely nudges.
+     4) Progress Tracking — Visual status views to see what is planned, in progress, and done.
+     5) Lightweight Collaboration — Comment on tasks and share updates without noisy chat threads.
+     6) Fast & Distraction-Free — Clean interface built for focus, with zero steep learning curve.
+
+4. Contact Section
+   - Contact form with Name, Email, and Message fields (with client-side validation/feedback).
+   - Visible company email address.
